@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Replay · Одежда &amp; время</title>
+  <meta name="description" content="Replay: винтажный магазин. Каждая вещь проверена руками, описана по мерам и получила вторую жизнь.">
+  <meta property="og:title" content="Replay · Одежда & время">
+  <meta property="og:description" content="Винтажная одежда и аксессуары: топы, джинсы, сумки, бижутерия.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aruzhan05otarova.github.io/replay/">
+  <link rel="canonical" href="https://aruzhan05otarova.github.io/replay/">
+  <meta name="theme-color" content="#f1f1f1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500;700;800&family=Chivo:wght@100;400;500&family=Open+Sans:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kapakana&text=R&display=block" rel="stylesheet">
+  <link rel="preload" as="image" href="img/model.webp">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#catalog">Перейти к каталогу</a>
+
+<div class="page">
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="top">
+    <a class="logo" href="#top" aria-label="Replay, на главную">
+      <span class="logo-r" aria-hidden="true">R</span><span class="logo-word">eplay</span>
+    </a>
+    <span class="header-line" aria-hidden="true"></span>
+    <nav class="nav" id="nav" aria-label="Меню">
+      <a href="#top" data-spy="top">Главная</a>
+      <a href="#catalog" data-spy="catalog">Каталог</a>
+      <a href="#reviews" data-spy="reviews">Отзывы</a>
+      <a href="#about" data-spy="about">О нас</a>
+    </nav>
+    <div class="header-icons">
+      <button class="icon-btn" id="bagBtn" type="button" aria-label="Корзина">
+        <svg class="ic-bag" viewBox="0 0 24 26" fill="none" aria-hidden="true"><path d="M17 11.6667V6.33333C17 4.91885 16.4381 3.56229 15.4379 2.5621C14.4377 1.5619 13.0812 1 11.6667 1C10.2522 1 8.89562 1.5619 7.89543 2.5621C6.89524 3.56229 6.33333 4.91885 6.33333 6.33333V11.6667M2.33333 9H21L22.3333 25H1L2.33333 9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="badge" data-cart-count hidden>0</span>
+      </button>
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Поиск по товарам">
+        <svg class="ic-search" viewBox="0 0 19 19" fill="none" aria-hidden="true"><path d="M16.5 16.5L12.1694 12.1694M12.1694 12.1694C13.3414 10.9973 13.9999 9.40756 13.9999 7.74996C13.9999 6.09237 13.3414 4.50267 12.1694 3.33057C10.9973 2.15848 9.40756 1.5 7.74996 1.5C6.09237 1.5 4.50267 2.15848 3.33057 3.33057C2.15848 4.50267 1.5 6.09237 1.5 7.74996C1.5 9.40756 2.15848 10.9973 3.33057 12.1694C4.50267 13.3414 6.09237 13.9999 7.74996 13.9999C9.40756 13.9999 10.9973 13.3414 12.1694 12.1694Z" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn" id="userBtn" type="button" aria-label="Вход в личный кабинет" aria-controls="login" aria-expanded="false">
+        <svg class="ic-user" viewBox="0 0 19 24" fill="none" aria-hidden="true"><path d="M14.3571 5.88889C14.3571 7.1855 13.8454 8.42901 12.9345 9.34586C12.0236 10.2627 10.7882 10.7778 9.5 10.7778C8.21181 10.7778 6.97637 10.2627 6.06548 9.34586C5.15459 8.42901 4.64286 7.1855 4.64286 5.88889C4.64286 4.59227 5.15459 3.34877 6.06548 2.43192C6.97637 1.51508 8.21181 1 9.5 1C10.7882 1 12.0236 1.51508 12.9345 2.43192C13.8454 3.34877 14.3571 4.59227 14.3571 5.88889ZM9.5 14.4444C7.24566 14.4444 5.08365 15.3458 3.48959 16.9503C1.89553 18.5548 1 20.7309 1 23H18C18 20.7309 17.1045 18.5548 15.5104 16.9503C13.9163 15.3458 11.7543 14.4444 9.5 14.4444Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="user-dot" hidden></span>
+      </button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Первый экран ===== -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <svg class="hero-lines" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path pathLength="1" d="M-30.5 932L1481 251"/>
+        <path pathLength="1" d="M87 -45.1L1497.9 825.4"/>
+        <path pathLength="1" d="M-139 393.9L1533.5 194.1"/>
+      </svg>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv hv-red2" style="--x:393;--y:520;--w:187;--h:257"></div>
+        <div class="hv hv-red1" style="--x:97;--y:0;--w:187;--h:257"></div>
+        <div class="hv hv-grey" style="--x:0;--y:230;--w:820;--h:357"></div>
+        <div class="hv hv-plus" style="--x:463;--y:208;--w:43;--h:43"><i></i><i></i></div>
+        <div class="hv hv-dots" style="--x:32;--y:509;--w:162;--h:152"></div>
+        <img class="hv hv-model" style="--x:100;--y:8;--w:476;--h:769" src="img/model.webp" width="952" height="1538" alt="">
+      </div>
+
+      <div class="hero-text">
+        <h1 class="hero-title" id="heroTitle">
+          <span class="visually-hidden">Одежда и время</span>
+          <span class="ht-line ht-1" aria-hidden="true"><span>ОДЕЖДА</span></span>
+          <span class="ht-line ht-2" aria-hidden="true"><span><em>&amp;</em>ВРЕМЯ</span></span>
+        </h1>
+        <a class="cta" href="#catalog"><span>Смотреть каталог</span></a>
+        <p class="hero-desc">Каждая вещь в магазине проверена руками, описана по мерам и получила вторую жизнь. Выберите то, <br>что прослужит ещё тридцать лет.</p>
+      </div>
+    </section>
+
+    <!-- ===== Бегущая строка ===== -->
+    <div class="ticker" aria-label="Объявление">
+      <div class="ticker-track">
+        <span>УЗНАТЬ АКТУАЛЬНОЕ НАЛИЧИЕ МОЖНО В ТЕЛЕГРАМ БОТЕ / МЕНЕДЖЕРЫ РАБОТАЮТ КАЖДЫЙ ДЕНЬ С 14 ДО 21 / НОВЫЕ ВЕЩИ КАЖДУЮ НЕДЕЛЮ / ЖЕЛАЕМ ХОРОШЕГО ВИНТАЖНОГО ШОПИНГА! /&nbsp;</span>
+        <span aria-hidden="true">УЗНАТЬ АКТУАЛЬНОЕ НАЛИЧИЕ МОЖНО В ТЕЛЕГРАМ БОТЕ / МЕНЕДЖЕРЫ РАБОТАЮТ КАЖДЫЙ ДЕНЬ С 14 ДО 21 / НОВЫЕ ВЕЩИ КАЖДУЮ НЕДЕЛЮ / ЖЕЛАЕМ ХОРОШЕГО ВИНТАЖНОГО ШОПИНГА! /&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ===== Каталог ===== -->
+    <section class="catalog" id="catalog" aria-labelledby="catalogTitle">
+      <h2 class="visually-hidden" id="catalogTitle">Каталог</h2>
+      <svg class="cat-lines" viewBox="0 0 1440 1240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path pathLength="1" d="M-222 -73.4L1582 1091.6"/>
+        <path pathLength="1" d="M1784.9 36.6L180.3 1463.8"/>
+      </svg>
+      <div class="cat-deco cat-red1" aria-hidden="true"></div>
+      <div class="cat-deco cat-red2" aria-hidden="true"></div>
+      <div class="cat-deco cat-dots" aria-hidden="true"></div>
+
+      <form class="search" role="search" onsubmit="return false">
+        <label class="visually-hidden" for="searchInput">Поиск по товарам</label>
+        <input id="searchInput" type="search" placeholder="ПОИСК ПО ТОВАРАМ" autocomplete="off" enterkeyhint="search">
+        <button class="search-clear" type="button" aria-label="Очистить поиск" hidden>×</button>
+        <svg class="search-ic" viewBox="0 0 19 19" fill="none" aria-hidden="true"><path d="M16.5 16.5L12.1694 12.1694M12.1694 12.1694C13.3414 10.9973 13.9999 9.40756 13.9999 7.74996C13.9999 6.09237 13.3414 4.50267 12.1694 3.33057C10.9973 2.15848 9.40756 1.5 7.74996 1.5C6.09237 1.5 4.50267 2.15848 3.33057 3.33057C2.15848 4.50267 1.5 6.09237 1.5 7.74996C1.5 9.40756 2.15848 10.9973 3.33057 12.1694C4.50267 13.3414 6.09237 13.9999 7.74996 13.9999C9.40756 13.9999 10.9973 13.3414 12.1694 12.1694Z" stroke="currentColor" stroke-width="3" stroke-linecap="square" stroke-linejoin="round"/></svg>
+      </form>
+
+      <div class="cat-body">
+        <aside class="cats" aria-label="Категории">
+          <span class="cats-arrow" aria-hidden="true"></span>
+          <span class="cats-thumb" aria-hidden="true"></span>
+          <ul>
+            <li><button type="button" data-cat="all" aria-pressed="true">ВСЕ</button></li>
+            <li><button type="button" data-cat="outer" aria-pressed="false">ВЕРХНЯЯ ОДЕЖДА</button></li>
+            <li><button type="button" data-cat="tops" aria-pressed="false">ТОПЫ</button></li>
+            <li><button type="button" data-cat="bags" aria-pressed="false">СУМКИ</button></li>
+            <li><button type="button" data-cat="glasses" aria-pressed="false">ОЧКИ</button></li>
+            <li><button type="button" data-cat="shoes" aria-pressed="false">ОБУВЬ</button></li>
+            <li><button type="button" data-cat="jewelry" aria-pressed="false">БИЖУТЕРИЯ</button></li>
+            <li><button type="button" data-cat="men" aria-pressed="false">МУЖСКОЕ</button></li>
+            <li><button type="button" data-cat="decor" aria-pressed="false">ДЕКОР</button></li>
+            <li><button type="button" data-cat="bottoms" aria-pressed="false">НИЗ</button></li>
+          </ul>
+        </aside>
+
+        <div class="grid-wrap">
+          <p class="cat-status visually-hidden" aria-live="polite"></p>
+          <ul class="grid" id="grid">
+            <li class="card" data-id="top-pink" data-cats="tops" data-price="8000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/top-pink.webp" style="--x:48;--y:32;--w:152;--h:248" width="304" height="496" alt="Кружевной розовый топ" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">ТОП РОЗОВЫЙ</h3>
+                <p class="card-desc">Кружевной розовый топ</p>
+                <p class="card-price">8000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="top-black" data-cats="tops" data-price="9000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/top-black.webp" style="--x:48;--y:59;--w:157;--h:209" width="314" height="418" alt="Черный топ с узорами" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">ТОП ЧЕРНЫЙ</h3>
+                <p class="card-desc">Топ черный с узорами</p>
+                <p class="card-price">9000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="jeans-beige" data-cats="bottoms" data-price="22000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/jeans-beige.webp" style="--x:53;--y:33;--w:159;--h:262" width="318" height="524" alt="Бежевые джинсы карго" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">ДЖИНСЫ БЕЖ</h3>
+                <p class="card-desc">Плотные джинсы грязного оттенка</p>
+                <p class="card-price">22000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="jeans-black" data-cats="bottoms men" data-price="18000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/jeans-black.webp" style="--x:70;--y:33;--w:129;--h:262" width="258" height="524" alt="Черные джинсы с карманами" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">ДЖИНСЫ ЧЕРНЫЕ</h3>
+                <p class="card-desc">Черные джинсы с множеством карманов</p>
+                <p class="card-price">18000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="bag" data-cats="bags" data-price="15000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/bag.webp" style="--x:56;--y:31;--w:150;--h:246" width="300" height="492" alt="Джинсовая сумка с вышивкой" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">СУМКА ДЕНИМ</h3>
+                <p class="card-desc">Джинсовая сумка с вышивкой</p>
+                <p class="card-price">15000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="corset" data-cats="tops" data-price="12000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/corset.webp" style="--x:51;--y:40;--w:152;--h:217" width="304" height="434" alt="Лиловый корсет с узором" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">КОРСЕТ ЛИЛОВЫЙ</h3>
+                <p class="card-desc">Корсет с узором пейсли</p>
+                <p class="card-price">12000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="pearls" data-cats="jewelry" data-price="7000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/pearls.webp" style="--x:42;--y:22;--w:178;--h:237" width="356" height="474" alt="Длинные жемчужные бусы" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">БУСЫ ЖЕМЧУГ</h3>
+                <p class="card-desc">Длинные бусы в&nbsp;несколько рядов</p>
+                <p class="card-price">7000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+            <li class="card" data-id="watch" data-cats="jewelry men decor" data-price="25000">
+              <button class="star" type="button" aria-label="В избранное" aria-pressed="false"><svg viewBox="0 0 26 25" aria-hidden="true"><use href="#star"/></svg></button>
+              <div class="card-img"><img src="img/watch.webp" style="--x:70;--y:45;--w:126;--h:183" width="252" height="366" alt="Карманные часы" loading="lazy"></div>
+              <div class="card-info">
+                <h3 class="card-title">ЧАСЫ КАРМАННЫЕ</h3>
+                <p class="card-desc">Карманные часы на&nbsp;цепочке</p>
+                <p class="card-price">25000 тг</p>
+              </div>
+              <button class="to-cart" type="button">В КОРЗИНУ</button>
+            </li>
+          </ul>
+          <div class="empty" hidden>
+            <p class="empty-title">Здесь пока пусто</p>
+            <p class="empty-text">Новые вещи приходят каждую неделю. Загляните позже или посмотрите весь каталог.</p>
+            <button class="btn-red" type="button" data-reset>Показать все</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Отзывы ===== -->
+    <section class="reviews" id="reviews" aria-labelledby="reviewsTitle">
+      <h2 class="sec-title reveal" id="reviewsTitle">ОТЗЫВЫ <em>/</em></h2>
+      <div class="rev-list">
+        <figure class="rev reveal">
+          <div class="rev-stars" aria-label="5 из 5">★★★★★</div>
+          <blockquote>Джинсы сели идеально: мерки в описании совпали до сантиметра. Упаковали аккуратно, с открыткой.</blockquote>
+          <figcaption><b>Дана</b><span>Астана</span></figcaption>
+        </figure>
+        <figure class="rev reveal">
+          <div class="rev-stars" aria-label="5 из 5">★★★★★</div>
+          <blockquote>Взяла карманные часы в подарок папе. Идут ровно, а выглядят так, будто им сто лет.</blockquote>
+          <figcaption><b>Алия</b><span>Алматы</span></figcaption>
+        </figure>
+        <figure class="rev reveal">
+          <div class="rev-stars" aria-label="5 из 5">★★★★★</div>
+          <blockquote>Корсет как из девяностых, но в отличном состоянии. Менеджер ответил за пять минут и помог с размером.</blockquote>
+          <figcaption><b>Мадина</b><span>Шымкент</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== О нас ===== -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about-left reveal">
+        <h2 class="sec-title" id="aboutTitle">О НАС</h2>
+        <p class="about-big">Мы ищем вещи, у&nbsp;которых <em>есть история</em></p>
+      </div>
+      <div class="about-right reveal">
+        <p class="about-text">Replay собирает одежду и аксессуары 80-х, 90-х и нулевых. Каждую вещь мы проверяем руками, чистим и описываем по мерам, чтобы она подошла с первого раза. Так одежда получает вторую жизнь, а вы получаете вещь, которой нет у других.</p>
+        <ul class="facts">
+          <li><b data-count="100" data-suffix="%">100%</b><span>вещей проверены руками</span></li>
+          <li><b>1</b><span>экземпляр каждой модели</span></li>
+          <li><b>14-21</b><span>менеджеры на связи каждый день</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo logo-foot" href="#top" aria-label="Replay, наверх"><span class="logo-r" aria-hidden="true">R</span><span class="logo-word">eplay</span></a>
+    <nav class="foot-nav" aria-label="Меню внизу">
+      <a href="#top">Главная</a><a href="#catalog">Каталог</a><a href="#reviews">Отзывы</a><a href="#about">О нас</a>
+    </nav>
+    <p class="foot-note">Учебный проект: сайт собран по макету в Figma. Магазин вымышленный, товары не продаются.</p>
+    <p class="foot-copy">© 2026 Replay</p>
+  </footer>
+</div>
+
+<!-- ===== Плавающая корзина ===== -->
+<button class="fab" id="fab" type="button" aria-label="Открыть корзину">
+  <svg viewBox="0 0 24 26" fill="none" aria-hidden="true"><path d="M17 11.6667V6.33333C17 4.91885 16.4381 3.56229 15.4379 2.5621C14.4377 1.5619 13.0812 1 11.6667 1C10.2522 1 8.89562 1.5619 7.89543 2.5621C6.89524 3.56229 6.33333 4.91885 6.33333 6.33333V11.6667M2.33333 9H21L22.3333 25H1L2.33333 9Z" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span class="badge" data-cart-count hidden>0</span>
+</button>
+
+<!-- ===== Вход ===== -->
+<section class="login" id="login" aria-label="Вход" hidden>
+  <button class="x-btn" type="button" data-close-login aria-label="Закрыть">×</button>
+  <div class="login-logo" aria-hidden="true"><span class="logo-r">R</span><span class="logo-word">eplay</span></div>
+  <h2 class="login-title" id="loginTitle">Авторизация</h2>
+  <form class="login-form" id="loginForm" novalidate>
+    <label class="lf-label" for="lfEmail">Эл. почта</label>
+    <input class="lf-input" id="lfEmail" name="email" type="email" autocomplete="email" inputmode="email" required>
+    <label class="lf-label lf-pass-label" for="lfPass">Пароль</label>
+    <input class="lf-input lf-pass" id="lfPass" name="password" type="password" autocomplete="current-password" required minlength="6">
+    <p class="lf-error" role="alert"></p>
+    <button class="lf-submit" type="submit">Авторизация</button>
+  </form>
+  <button class="lf-link lf-reg" type="button" data-mode="register">Зарегистрироваться</button>
+  <button class="lf-link lf-rest" type="button" data-mode="restore">Восстановить пароль</button>
+  <p class="lf-note">Учебный проект: данные никуда не отправляются и не сохраняются.</p>
+</section>
+
+<!-- ===== Корзина ===== -->
+<div class="drawer-bg" id="drawerBg" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Корзина" hidden>
+  <div class="dr-head">
+    <h2>КОРЗИНА</h2>
+    <button class="x-btn" type="button" data-close-drawer aria-label="Закрыть корзину">×</button>
+  </div>
+  <ul class="dr-list" id="drList"></ul>
+  <div class="dr-empty" id="drEmpty">
+    <p class="empty-title">Корзина пустая</p>
+    <p class="empty-text">Нажмите «В корзину» под любой вещью в каталоге.</p>
+    <button class="btn-red" type="button" data-go-catalog>Перейти в каталог</button>
+  </div>
+  <div class="dr-foot" id="drFoot">
+    <p class="dr-total"><span>Итого</span><b id="drTotal">0 тг</b></p>
+    <button class="btn-red dr-order" type="button" id="orderBtn">Оформить заказ</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="star" d="M11.4214 1.53219C11.807 0.34604 13.4816 0.34604 13.8659 1.53219L15.8182 7.55181C15.9022 7.81002 16.0655 8.035 16.2848 8.1946C16.5041 8.3542 16.7681 8.44026 17.0391 8.44046H23.356C24.6014 8.44046 25.118 10.0374 24.1117 10.7715L19.0017 14.491C18.7822 14.6509 18.6188 14.8763 18.535 15.135C18.4512 15.3936 18.4512 15.6722 18.5351 15.9308L20.4861 21.9505C20.8717 23.1379 19.5158 24.1244 18.5094 23.3903L13.3994 19.6709C13.1798 19.5109 12.9152 19.4247 12.6437 19.4247C12.3721 19.4247 12.1076 19.5109 11.888 19.6709L6.77793 23.3903C5.7716 24.1244 4.41569 23.1366 4.80126 21.9505L6.75222 15.9308C6.83612 15.6722 6.83617 15.3936 6.75236 15.135C6.66855 14.8763 6.50519 14.6509 6.28569 14.491L1.17565 10.7715C0.168035 10.0374 0.687264 8.44046 1.93136 8.44046H8.24693C8.51818 8.44053 8.78249 8.3546 9.00203 8.19498C9.22158 8.03536 9.38509 7.81023 9.46918 7.55181L11.4214 1.53219Z"/>
+  </defs>
+</svg>
+
+<script src="script.js" defer></script>
+</body>
+</html>
